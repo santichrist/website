@@ -1,6 +1,6 @@
 ---
 title: "Diary Entry #10"
-description: "so what did i make of the last like month or so?"
+description: "so what did i make of the last month or so?"
 date: 2026-12-06
 featured_image: "/images/diary/angelic.jpg"
 ---
